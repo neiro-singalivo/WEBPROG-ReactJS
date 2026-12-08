@@ -1,7 +1,7 @@
 function PhoneFrame({ children }) {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#1b3356] py-6">
-      <div className="relative h-[640px] w-[320px] overflow-hidden rounded-[40px] border-[14px] border-[#1e1e1e] bg-[#395784] shadow-2xl">
+    <div className="min-h-screen bg-[#1b3356] sm:flex sm:items-center sm:justify-center sm:py-6">
+      <div className="relative h-dvh w-full overflow-hidden bg-[#395784] sm:h-[640px] sm:w-[320px] sm:rounded-[40px] sm:border-[14px] sm:border-[#1e1e1e] sm:shadow-2xl">
         {children}
       </div>
     </div>

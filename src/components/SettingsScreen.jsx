@@ -15,7 +15,9 @@ function SettingsScreen({ user, theme, onThemeChange, onSwitchUser }) {
     <>
       <ScreenTitle>Settings</ScreenTitle>
       <div className="mx-5 my-4 flex items-center gap-4 text-white">
-        <i className="fa-solid fa-user flex h-[60px] w-[60px] items-center justify-center rounded-full bg-[#14b8c8] text-2xl"></i>
+        <div className="flex h-[60px] w-[60px] items-center justify-center rounded-full bg-[#14b8c8] text-2xl">
+          <i className="fa-solid fa-user"></i>
+        </div>
         <div>
           <p className="text-lg font-medium">{user}</p>
           <p className="text-[13px] opacity-75">This is your user profile.</p>
